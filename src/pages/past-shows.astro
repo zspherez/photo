@@ -43,13 +43,13 @@ const showsData = [
       { name: "ARC Music Festival", city: "Chicago", venue: "Union Park", photographed: true, photographedArtists: ["Luke Dean B2B Matisa", "It's Murph"], allArtists: ["GENESI", "Notion", "Interplanetary Criminal B2B Malugi", "Hamdi B2B Riordan", "Luke Alessi B2B Matisa", "It's Murph", "Adam Beyer B2B Layton Giordani", "Fisher", "Skepta Mas Tiempo B2B Green Velvet", "Riordan B2B Obskur", "AYYBO", "Max Styler", "Eli Brown", "John Summit"] },
       { name: "Ranger Trucco ARC Pre-party", city: "Chicago", venue: "JP Grazianos", photographed: false, photographedArtists: [], allArtists: ["Ranger Trucco"] },
       { name: "Lollapalooza", city: "Chicago", venue: "Grant Park", photographed: true, photographedArtists: ["Daniel Allan"], allArtists: ["Dom Dolla", "Martin Garrix", "GRYFFIN", "Daniel Allan", "Mau P", "Cloonee", "Gracie Abrams", "Levity", "Two Friends", "Rüfüs Du Sol", "Barry Can't Swim"] },
-      { name: "Coldplay", city: "Miami", venue: "Hard Rock Stadium", photographed: false, photographedArtists: [], allArtists: ["Coldplay"] },
+      { name: "Music of the Spheres Tour", city: "Miami", venue: "Hard Rock Stadium", photographed: false, photographedArtists: [], allArtists: ["Coldplay"] },
       { name: "Angrybaby", city: "New York City", venue: "Boat Party", photographed: true, photographedArtists: ["Angrybaby", "SEUNG"], allArtists: ["Angrybaby", "SEUNG"] },
       { name: "Sammy Virji", city: "New York City", venue: "Times Square", photographed: true, photographedArtists: ["Sammy Virji"], allArtists: ["Sammy Virji"] },
       { name: "Max Styler", city: "New York City", venue: "Ruins at Knockdown Center", photographed: false, photographedArtists: [], allArtists: ["Max Styler"] },
       { name: "Project Glow", city: "DC", venue: "RFK Festival Grounds", photographed: false, photographedArtists: [], allArtists: ["Kaskade", "Chris Lake", "Subtronics", "Wooli", "Odd Mob", "Matroda", "Loud Luxury"] },
       { name: "SEUNG", city: "New York City", venue: "Music for a While", photographed: true, photographedArtists: ["SEUNG"], allArtists: ["SEUNG"] },
-      { name: "GRYFFIN", city: "Nashville", venue: "Pinnacle", photographed: true, photographedArtists: ["GRYFFIN"], allArtists: ["GRYFFIN", "LAVERN", "Cheyenne Giles"] },
+      { name: "GRYFFIN: PULSE", city: "Nashville", venue: "Pinnacle", photographed: true, photographedArtists: ["GRYFFIN"], allArtists: ["GRYFFIN", "LAVERN", "Cheyenne Giles"] },
       { name: "Daniel Allan", city: "New York City", venue: "Elsewhere", photographed: true, photographedArtists: ["Daniel Allan"], allArtists: ["Daniel Allan"] },
       { name: "ZAY", city: "Nashville", venue: "Night We Met", photographed: true, photographedArtists: ["ZAY", "ALEX RAYNE", "Peterson B2B Lucas."], allArtists: ["ZAY", "ALEX RAYNE", "Peterson B2B Lucas."] },
       { name: "Max Styler", city: "Aspen", venue: "Belly Up", photographed: true, photographedArtists: ["Max Styler"], allArtists: ["Max Styler"] },
@@ -61,10 +61,10 @@ const showsData = [
   {
     year: "2024",
     shows: [
-      { name: "Taylor Swift", city: "Vancouver", venue: "BC Place", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
-      { name: "Taylor Swift", city: "Vancouver", venue: "BC Place", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Eras Tour", city: "Vancouver", venue: "BC Place", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Eras Tour", city: "Vancouver", venue: "BC Place", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
       { name: "Steve Angello", city: "New York City", venue: "Brooklyn Mirage", photographed: false, photographedArtists: [], allArtists: ["Steve Angello"] },
-      { name: "Taylor Swift", city: "Miami", venue: "Hard Rock Stadium", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Eras Tour", city: "Miami", venue: "Hard Rock Stadium", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
       { name: "SEUNG", city: "New York City", venue: "Great Hall", photographed: true, photographedArtists: ["SEUNG"], allArtists: ["SEUNG"] },
       { name: "Disclosure", city: "New York City", venue: "Ruins at Knockdown Center", photographed: false, photographedArtists: [], allArtists: ["Disclosure"] },
       { name: "John Summit Afters", city: "Chicago", venue: "Radius", photographed: true, photographedArtists: ["John Summit"], allArtists: ["John Summit"] },
@@ -76,38 +76,38 @@ const showsData = [
       { name: "Disclosure B2B Green Velvet ARC Afters", city: "Chicago", venue: "Radius", photographed: false, photographedArtists: [], allArtists: ["Disclosure B2B Green Velvet"] },
       { name: "ARC Music Festival", city: "Chicago", venue: "Union Park", photographed: true, photographedArtists: ["Jenn Getz & Alfie", "Avalon Emerson"], allArtists: ["Barry Can't Swim", "Salute B2B Barry Can't Swim", "Mau P", "Riordan", "Green Velvet", "Gorgon City", "Jenn Getz & Alfie", "Avalon Emerson", "Mau P B2B Green Velvet"] },
       { name: "ZAY", city: "New York City", venue: "Summer Club", photographed: true, photographedArtists: ["ZAY"], allArtists: ["ZAY"] },
-      { name: "Taylor Swift", city: "Zurich", venue: "Stadion Letzigrund", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Eras Tour", city: "Zurich", venue: "Stadion Letzigrund", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
       { name: "Ian Asher", city: "Houston", venue: "NOTO", photographed: true, photographedArtists: ["Ian Asher"], allArtists: ["Ian Asher"] },
       { name: "Tyler Childers", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Tyler Childers"], allArtists: ["Tyler Childers"] },
-      { name: "Wooli", city: "Nashville", venue: "Municipal Auditorium", photographed: true, photographedArtists: ["Wooli"], allArtists: ["Wooli", "Subtronics"] },
-      { name: "Mau P Afters", city: "Nashville", venue: "The Caverns", photographed: true, photographedArtists: ["Mau P"], allArtists: ["Mau P"] },
+      { name: "TESSERACT Tour", city: "Nashville", venue: "Municipal Auditorium", photographed: true, photographedArtists: ["Wooli"], allArtists: ["Wooli", "Subtronics"] },
+      { name: "Mau P in The Caverns", city: "Nashville", venue: "The Caverns", photographed: true, photographedArtists: ["Mau P"], allArtists: ["Mau P"] },
       { name: "Stolen Gin", city: "Nashville", venue: "The End", photographed: true, photographedArtists: ["Stolen Gin"], allArtists: ["Stolen Gin"] }    ]
   },
   {
     year: "2023",
     shows: [
-      { name: "Travis Scott", city: "Nashville", venue: "Bridgestone Arena", photographed: false, photographedArtists: [], allArtists: ["Travis Scott"] },
+      { name: "Utopia Tour Presents Circus Maximus", city: "Nashville", venue: "Bridgestone Arena", photographed: false, photographedArtists: [], allArtists: ["Travis Scott"] },
       { name: "Lights on the Lawn", city: "Nashville", venue: "Alumni Lawn", photographed: true, photographedArtists: ["ALEX RAYNE"], allArtists: ["Loud Luxury", "ALEX RAYNE"] },
-      { name: "Arctic Monkeys", city: "Nashville", venue: "Ascend Ampitheatre", photographed: true, photographedArtists: ["Arctic Monkeys"], allArtists: ["AArctic Monkeys"] },
-      { name: "Taylor Swift", city: "Seattle", venue: "Lumen Field", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
-      { name: "Taylor Swift", city: "Seattle", venue: "Lumen Field", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Car Tour", city: "Nashville", venue: "Ascend Ampitheatre", photographed: true, photographedArtists: ["Arctic Monkeys"], allArtists: ["AArctic Monkeys"] },
+      { name: "The Eras Tour", city: "Seattle", venue: "Lumen Field", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Eras Tour", city: "Seattle", venue: "Lumen Field", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
       { name: "Jason Mraz", city: "Seattle", venue: "Chateau Ste. Michelle Winery", photographed: true, photographedArtists: ["Jason Mraz"], allArtists: ["Jason Mraz"] },
       { name: "Whiskey Myers", city: "Seattle", venue: "Chateau Ste. Michelle Winery", photographed: true, photographedArtists: ["Whiskey Myers"], allArtists: ["Whiskey Myers"] },
-      { name: "Taylor Swift", city: "Chicago", venue: "Soldier Field", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
+      { name: "The Eras Tour", city: "Chicago", venue: "Soldier Field", photographed: false, photographedArtists: [], allArtists: ["Taylor Swift"] },
     ]
   },
   {
     year: "2022",
     shows: [
       { name: "Yung Gravy", city: "Nashville", venue: "Marathon Music Works", photographed: true, photographedArtists: ["Yung Gravy"], allArtists: ["Yung Gravy"] },
-      { name: "Panic! At the Disco", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Panic! At the Disco"], allArtists: ["Panic! At the Disco"] },
+      { name: "Viva Las Vengeance Tour", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Panic! At the Disco"], allArtists: ["Panic! At the Disco"] },
       { name: "Lights on the Lawn", city: "Nashville", venue: "Alumni Lawn", photographed: true, photographedArtists: ["Two Friends"], allArtists: ["Two Friends"] },
-      { name: "Peter McPoland", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Peter McPoland"], allArtists: ["Peter McPoland", "Twenty One Pilots"] },
+      { name: "The Icy Tour", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Peter McPoland"], allArtists: ["Peter McPoland", "Twenty One Pilots"] },
       { name: "Live on the Green", city: "Nashville", venue: "Public Square Park", photographed: true, photographedArtists: ["The Criticals", "COIN", "Devon Gilfillian"], allArtists: ["The Criticals", "COIN", "Devon Gilfillian"] },
       { name: "Benee", city: "Seattle", venue: "Showbox", photographed: false, photographedArtists: [], allArtists: ["Benee"] },
-      { name: "AJR", city: "Seattle", venue: "White River Amphitheatre", photographed: false, photographedArtists: [], allArtists: ["AJR"] },
-      { name: "Coldplay", city: "Houston", venue: "NRG Stadium", photographed: false, photographedArtists: [], allArtists: ["Coldplay"] },
-      { name: "Tame Impala", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Tame Impala"], allArtists: ["Tame Impala"] },
+      { name: "The OK Orchestra Tour", city: "Seattle", venue: "White River Amphitheatre", photographed: false, photographedArtists: [], allArtists: ["AJR"] },
+      { name: "Music of the Spheres World Tour", city: "Houston", venue: "NRG Stadium", photographed: false, photographedArtists: [], allArtists: ["Coldplay"] },
+      { name: "The Slow Rush Tour", city: "Nashville", venue: "Bridgestone Arena", photographed: true, photographedArtists: ["Tame Impala"], allArtists: ["Tame Impala"] },
       { name: "Rites of Spring", city: "Nashville", venue: "Alumni Lawn", photographed: false, photographedArtists: [], allArtists: ["2 Chainz", "Waka Flocka", "GAYLE"] },
       { name: "Yung Gravy", city: "Nashville", venue: "Marathon Music Works", photographed: false, photographedArtists: [], allArtists: ["Yung Gravy"] }
     ]
@@ -129,13 +129,13 @@ const showsData = [
     year: "2019",
     shows: [
       { name: "Indigo Girls", city: "Houston", venue: "Jones Hall", photographed: false, photographedArtists: [], allArtists: ["Indigo Girls", "Houston Symphony"] },
-      { name: "Panic! At the Disco", city: "Houston", venue: "NRG Stadium", photographed: false, photographedArtists: [], allArtists: ["Panic! At the Disco"] }
+      { name: "Panic! At the Disco @ Rodeo Houston", city: "Houston", venue: "NRG Stadium", photographed: false, photographedArtists: [], allArtists: ["Panic! At the Disco"] }
     ]
   },
   {
     year: "2018",
     shows: [
-      { name: "Kendrick Lamar", city: "The Woodlands", venue: "Cynthia Woods Mitchell Pavilion", photographed: false, photographedArtists: [], allArtists: ["Kendrick Lamar"] }
+      { name: "The Championship Tour", city: "The Woodlands", venue: "Cynthia Woods Mitchell Pavilion", photographed: false, photographedArtists: [], allArtists: ["Kendrick Lamar"] }
     ]
   },
   {
@@ -147,7 +147,7 @@ const showsData = [
   {
     year: "2016",
     shows: [
-      { name: "Coldplay", city: "Dallas", venue: "AT&T Stadium", photographed: false, photographedArtists: [], allArtists: ["Coldplay"] }
+      { name: "A Head Full of Dreams Tour", city: "Dallas", venue: "AT&T Stadium", photographed: false, photographedArtists: [], allArtists: ["Coldplay"] }
     ]
   },
   {
@@ -165,7 +165,7 @@ const showsData = [
   {
     year: "2013",
     shows: [
-      { name: "Imagine Dragons", city: "The Woodlands", venue: "Cynthia Woods Mitchell Pavilion", photographed: false, photographedArtists: [], allArtists: ["Imagine Dragons"] }
+      { name: "Night Visions Tour", city: "The Woodlands", venue: "Cynthia Woods Mitchell Pavilion", photographed: false, photographedArtists: [], allArtists: ["Imagine Dragons"] }
     ]
   },
   {
